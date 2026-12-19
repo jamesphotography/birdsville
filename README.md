@@ -1,5 +1,20 @@
 # Birdsville
 
+> **⚠️ 本仓库已存档，不再更新 / This repository is archived and no longer updated.**
+>
+> 2026-12 起，Birdsville 的代码已整体并入 [SuperPicky](https://github.com/jamesphotography/SuperPicky)
+> 仓库的 `app/` 目录（保留完整历史），作为 SuperPicky 5.0 的桌面外壳继续开发。
+> 后续的改动、问题反馈请到 SuperPicky 仓库。
+>
+> 将来 Birdsville 有可能重新作为一个独立的看图浏览器继续发展，但那会是一个与选鸟无关的通用看图工具。
+>
+> Since 2026-12 the Birdsville code lives in the `app/` folder of the
+> [SuperPicky](https://github.com/jamesphotography/SuperPicky) repository (full history kept),
+> where it continues as the desktop shell of SuperPicky 5.0. Please send changes and issues there.
+>
+> Birdsville may one day continue as a standalone image browser again, but as a general-purpose
+> viewer unrelated to bird culling.
+
 A fast, cross-platform RAW browser for bird and wildlife photographers — built for
 "speed picking" thousands of burst shots without waiting for Lightroom.
 
